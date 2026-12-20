@@ -1,6 +1,10 @@
 # Wirote
 
-Data scientist. I take a question from a rough brief through a plan to a result someone else can rerun.
+Data scientist in Bangkok. I take a question from a rough brief through a plan to a result someone else can rerun.
+
+## Stack
+
+- Python
 
 ## Focus
 
